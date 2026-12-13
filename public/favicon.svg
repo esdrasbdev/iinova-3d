@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="IINOVA 3D">
+  <defs>
+    <linearGradient id="g" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2E86FF"/>
+      <stop offset="1" stop-color="#0A3FB0"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 2 58 17v30L32 62 6 47V17Z" fill="url(#g)"/>
+  <path d="M32 6 54 18.8v26.4L32 58 10 45.2V18.8Z" fill="none" stroke="#8CC0FF" stroke-opacity=".45" stroke-width="1"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="25" letter-spacing="-1.5" fill="#ffffff">3D</text>
+</svg>
